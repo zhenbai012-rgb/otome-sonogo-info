@@ -8,7 +8,7 @@
 
 [原作官网（Navel）](https://project-navel.com/otome_sonogo/)
 
-Android 移植：**dkdtheworld0**。移植版可在日语、中文与日中逐句对照之间切换；中文有 AI 汉化与既有人工汉化两个独立译源。感谢原作团队和既有汉化的参与者。
+Android 移植：**dkdtheworld0**（[InariGal 个人主页](https://inarigal.com/user/68056)）。移植版可在日语、中文与日中逐句对照之间切换；中文有 AI 汉化与既有人工汉化两个独立译源。感谢原作团队和既有汉化的参与者。
 
 ## 版权与免责声明
 
